@@ -1,0 +1,6 @@
+{
+  "name": "DEAW | AI Web Development",
+  "description": "DEAW helps small and medium businesses with AI web development, workflow solutions, and digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
