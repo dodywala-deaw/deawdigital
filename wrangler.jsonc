@@ -1,7 +1,9 @@
 {
+  
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "deaw-website",
-  "pages_build_output_dir": "./dist",
-  "compatibility_date": "2026-01-01",
-  "compatibility_flags": ["nodejs_compat"]
+  "name": "deawdigital",
+  "compatibility_date": "2026-12-28",
+  "assets": {
+    "directory": "./dist"
+
 }
